@@ -14,16 +14,16 @@ runs-on: ubuntu-latest
 
 steps:
 - name: Checkout Code
-uses: actions/checkout@v4
+  uses: actions/checkout@v4
 
 - name: Display Message
-run: echo "CI Pipeline Started"
+  run: echo "CI Pipeline Started"
 
 - name: Check Files
-run: ls -la
+  run: ls -la
 
 - name: Build Application
-run: echo "Application Build Successful"
+  run: echo "Application Build Successful"
 
 
 push:
