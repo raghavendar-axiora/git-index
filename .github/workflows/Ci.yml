@@ -24,10 +24,3 @@ steps:
 
 - name: Build Application
   run: echo "Application Build Successful"
-
-
-push:
-
-git add .
-git commit -m "added GitHub actions workflow"
-git push origin main
