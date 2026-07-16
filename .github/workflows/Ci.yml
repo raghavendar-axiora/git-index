@@ -1,0 +1,33 @@
+name: DevOps CI Pipeline
+
+on:
+push:
+branches:
+- main
+pull_request:
+branches:
+- main
+
+jobs:
+build:
+runs-on: ubuntu-latest
+
+steps:
+- name: Checkout Code
+uses: actions/checkout@v4
+
+- name: Display Message
+run: echo "CI Pipeline Started"
+
+- name: Check Files
+run: ls -la
+
+- name: Build Application
+run: echo "Application Build Successful"
+
+
+push:
+
+git add .
+git commit -m "added GitHub actions workflow"
+git push origin main
